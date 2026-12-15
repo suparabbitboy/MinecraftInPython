@@ -1,0 +1,16 @@
+{
+    "name": "New World",
+    "size": [
+        1000,
+        128,
+        1000
+    ],
+    "chunk_size": 16,
+    "spawn": [
+        500.0,
+        18.0,
+        500.0
+    ],
+    "day_time": 25.31799999999932,
+    "multiplayer": false
+}
